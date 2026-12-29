@@ -126,7 +126,7 @@ with detect_tab:
 
         found = []
         for box in result.boxes:
-                       name = "pothole" if len(result.names) == 1 else str(result.names[int(box.cls)]).lower().replace(" ", "_")
+            name = "pothole" if len(result.names) == 1 else str(result.names[int(box.cls)]).lower().replace(" ", "_")
             w, h = box.xywhn[0][2:].tolist()
             found.append({"Hazard": name, "Confidence": round(float(box.conf), 2),
                           "Severity": severity(name, w * h)})
