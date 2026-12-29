@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+ultralytics-opencv-headless
+streamlit==1.69.0
+streamlit-js-eval
